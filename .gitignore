@@ -51,4 +51,6 @@ prisma/*.db-journal
 
 ml-service*
 
-.swc/
+.swc/build_output.txt
+grep_results.txt
+scratch/
